@@ -1,6 +1,6 @@
 # Hi, I'm Ritik Panchal 👋
 
-**Software Engineer (SDE 1) at Leena AI** · Backend-focused full-stack developer · B.Tech Software Engineering, DTU (2024)
+**Software Engineer at Zomato** · Backend-focused full-stack developer · B.Tech Software Engineering, DTU (2024)
 
 I build scalable backend services with **Node.js, TypeScript, NestJS and MongoDB**, and full-stack web apps with **React**. I enjoy problem solving: **800+ problems on LeetCode** and **Specialist on Codeforces**.
 
