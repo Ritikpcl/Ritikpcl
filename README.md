@@ -73,10 +73,9 @@ Backend-focused **Software Engineer** who builds reliable, high-scale services f
 | [Kanban Dashboard](https://github.com/Ritikpcl/kanban-dashboard) | Kanban board that regroups and sorts tickets by status, user or priority | React, Context API |
 | [Waste Tracker](https://github.com/Xaier310/wasteTracker) | Map-based waste reporting and tracking app (team project) | MERN |
 
-## 📊 GitHub stats
+## 📊 GitHub activity
 
 <p align="center">
-  <img src="./profile/stats.svg" alt="GitHub stats" height="165" />
   <img src="./profile/top-langs.svg" alt="Top languages" height="165" />
 </p>
 
