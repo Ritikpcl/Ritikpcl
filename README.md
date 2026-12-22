@@ -1,33 +1,91 @@
-# Hi, I'm Ritik Panchal 👋
+<p align="center">
+  <img src="./assets/header.svg" alt="Hi, I'm Ritik Panchal" width="100%" />
+</p>
 
-**Software Engineer at Zomato** · Backend-focused full-stack developer · B.Tech Software Engineering, DTU (2024)
+<p align="center">
+  <img src="./assets/typing.svg" alt="Software Engineer at Zomato (Nugget AI) · Backend: Go, Node.js, TypeScript, gRPC" />
+</p>
 
-I build scalable backend services with **Node.js, TypeScript, NestJS and MongoDB**, and full-stack web apps with **React**. I enjoy problem solving: **800+ problems on LeetCode** and **Specialist on Codeforces**.
+<p align="center">
+  <a href="https://www.linkedin.com/in/ritik-panchal-9444b0240/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://ritikpcl-portfolio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://leetcode.com/ritik_pcl"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://codeforces.com/profile/ritik_pcl"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
+</p>
 
-- 🔭 At work: microservices for a case-management platform, and GenAI/NLP features that cluster helpdesk tickets and automate fixes
-- 🌱 Interested in: distributed systems, system design and applied AI
-- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/ritik-panchal-9444b0240/) · [Portfolio](https://github.com/Ritikpcl/ritik-portfolio)
+---
 
-## Tech stack
+## 🚀 About me
 
-**Languages:** C++ · JavaScript · TypeScript · Python · SQL
-**Backend:** Node.js · NestJS · Express · MongoDB · MySQL · RabbitMQ · Firebase
-**Frontend:** React · Redux · Tailwind CSS · Material UI
-**Tools:** Git · Docker · Postman · Vercel
+Backend-focused **Software Engineer** who builds reliable, high-scale services for AI products. B.Tech in Software Engineering from **Delhi Technological University** (2024, 8.59 CGPA).
 
-## Featured projects
+- 🔭 **Now: SDE at Zomato (Nugget AI)**, Nov 2025 to present
+  - Scaled the AI voice dialer from **150 to 1,000+ concurrent calls** with query optimisation, caching and Go concurrency
+  - Built a real-time event timeline for AI voice calls on an event-driven pipeline (AWS SQS, MQTT, MongoDB, gRPC)
+  - Lead the AI voice dialer team and integrations with **10+ telephony providers**
+  - Migrated the RAG pipeline from OpenSearch to Elasticsearch, and designed a PII sanitisation layer for LLM prompts
+- 💼 **Before: SDE I (Backend) at Leena AI**, Jan 2024 to Oct 2025
+  - Built the GenAI/NLP Helpdesk Insights platform: **70% fewer tickets, 30% faster resolution**
+  - Bulk ticket ingestion with streaming and RabbitMQ: **85% higher throughput**
+  - Moved the case management system to microservices, with Jest tests at 95%+ coverage
+- 🌱 Interested in distributed systems, event-driven architecture and applied AI
+
+## 🛠️ Tech stack
+
+**Languages**
+
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Backend and data**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat-square&logo=grpc&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![AWS SQS](https://img.shields.io/badge/AWS_SQS-FF4F8B?style=flat-square&logo=amazonsqs&logoColor=white)
+
+**Frontend, cloud and tools**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+
+## 📂 Featured projects
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [Connectify 2.0](https://github.com/Ritikpcl/Connectify-2.0) | Responsive social media app with posts, follows and AI image generation | MongoDB, Express, React, Node, JWT, Hugging Face |
-| [Chatify](https://github.com/Ritikpcl/Chatify) | Real-time group chat with Google sign-in and AI reply, rephrase and image tools | React, Firebase, Tailwind |
-| [Suvidha NGO Admin Dashboard](https://github.com/Ritikpcl/Suvidha-NGO-Admin-Dashboard) | Internal tool built during my internship: generates offer-letter PDFs and emails them to interns | MERN, Nodemailer |
+| [Connectify 2.0](https://github.com/Ritikpcl/Connectify-2.0) | Responsive social platform with posts, follows and AI image generation | MERN, JWT, Hugging Face |
+| [Chatify](https://github.com/Ritikpcl/Chatify) | Real-time group chat with Google sign-in and AI reply, rephrase and image tools | React, Firebase, OpenAI |
+| [Suvidha NGO Admin Dashboard](https://github.com/Ritikpcl/Suvidha-NGO-Admin-Dashboard) | Internal tool that generates offer-letter PDFs and emails them to interns | MERN, Nodemailer |
 | [Kanban Dashboard](https://github.com/Ritikpcl/kanban-dashboard) | Kanban board that regroups and sorts tickets by status, user or priority | React, Context API |
-| [Portfolio](https://github.com/Ritikpcl/ritik-portfolio) | My personal portfolio site with a working contact form | React, styled-components, EmailJS |
+| [Waste Tracker](https://github.com/Xaier310/wasteTracker) | Map-based waste reporting and tracking app (team project) | MERN |
 
-## Problem solving
+## 📊 GitHub stats
 
-- **LeetCode:** 800+ problems solved · [solutions](https://github.com/Ritikpcl/LeetCode-GFG)
-- **Codeforces:** Specialist · [solutions](https://github.com/Ritikpcl/Comp-Prog)
+<p align="center">
+  <img src="./profile/stats.svg" alt="GitHub stats" height="165" />
+  <img src="./profile/top-langs.svg" alt="Top languages" height="165" />
+</p>
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Ritikpcl&show_icons=true&hide_border=true)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/snake.svg" />
+    <img alt="Contribution snake" src="./profile/snake.svg" />
+  </picture>
+</p>
+
+<p align="center"><i>Cards refresh daily through a GitHub Action in this repo.</i></p>
