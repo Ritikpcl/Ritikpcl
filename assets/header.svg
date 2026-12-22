@@ -42,7 +42,7 @@
       <animateTransform attributeName="transform" type="rotate" values="0 828 80;18 828 80;-8 828 80;18 828 80;0 828 80;0 828 80" keyTimes="0;0.1;0.2;0.3;0.4;1" dur="2.5s" repeatCount="indefinite"/>
     </text>
     <text x="500" y="135" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#c9d1d9">
-      Backend Software Engineer · Distributed Systems · Applied AI
+      Backend Software Engineer · Voice AI · Applied AI
       <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.4;1" dur="2s" fill="freeze"/>
     </text>
   </g>
